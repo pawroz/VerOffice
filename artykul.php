@@ -80,6 +80,27 @@ require __DIR__ . '/includes/header.php';
           <p><?= h($block) ?></p>
         <?php elseif (isset($block['h2'])): ?>
           <h2><?= h($block['h2']) ?></h2>
+        <?php elseif (isset($block['table'])): ?>
+          <div class="article-table-wrap">
+            <table class="article-table">
+              <thead>
+                <tr>
+                  <?php foreach ($block['table']['head'] as $cell): ?>
+                    <th scope="col"><?= h($cell) ?></th>
+                  <?php endforeach; ?>
+                </tr>
+              </thead>
+              <tbody>
+                <?php foreach ($block['table']['rows'] as $row): ?>
+                  <tr>
+                    <?php foreach ($row as $i => $cell): ?>
+                      <?php if ($i === 0): ?><th scope="row"><?= h($cell) ?></th><?php else: ?><td><?= h($cell) ?></td><?php endif; ?>
+                    <?php endforeach; ?>
+                  </tr>
+                <?php endforeach; ?>
+              </tbody>
+            </table>
+          </div>
         <?php elseif (isset($block['note'])): ?>
           <p class="article-note"><?= h($block['note']) ?></p>
         <?php elseif (isset($block['list'])): ?>
