@@ -22,6 +22,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://lesnaprawo.pl/blog/najem-krotkoterminowy-nowe-przepisy</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://lesnaprawo.pl/blog/nowe-obowiazki-pracodawcow-mobbing</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>

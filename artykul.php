@@ -103,12 +103,15 @@ require __DIR__ . '/includes/header.php';
           </div>
         <?php elseif (isset($block['note'])): ?>
           <p class="article-note"><?= h($block['note']) ?></p>
+        <?php elseif (isset($block['h3'])): ?>
+          <h3><?= h($block['h3']) ?></h3>
         <?php elseif (isset($block['list'])): ?>
-          <ul>
+          <?php $__tag = empty($block['ordered']) ? 'ul' : 'ol'; ?>
+          <<?= $__tag ?>>
             <?php foreach ($block['list'] as $item): ?>
               <li><?= h($item) ?></li>
             <?php endforeach; ?>
-          </ul>
+          </<?= $__tag ?>>
         <?php elseif (isset($block['box'])): ?>
           <div class="article-box">
             <?php foreach ($block['box'] as $paragraph): ?>

@@ -222,8 +222,12 @@ img{max-width:100%;display:block}
 /* Treść artykułów i strony RODO — wyjustowana, z dzieleniem wyrazów (strona ma lang="pl"). */
 .article-body p,.article-body li{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 .article-body h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;letter-spacing:.3px;color:#2D241E;margin:52px 0 18px}
-.article-body ul{margin:0 0 24px;padding:0;list-style:none}
+.article-body ul,.article-body ol{margin:0 0 24px;padding:0;list-style:none}
 .article-body li{position:relative;padding-left:26px;font-size:16px;line-height:1.8;color:#5b4a3f;font-weight:300;margin-bottom:8px}
+.article-body ol{counter-reset:art-ol}
+.article-body ol>li{counter-increment:art-ol}
+.article-body ol>li::before{content:counter(art-ol) ".";width:auto;height:auto;background:none;top:0;color:#b07d3f;font-weight:600}
+.article-body h3{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:23px;letter-spacing:.2px;color:#2D241E;margin:38px 0 12px}
 .article-body li::before{content:"";position:absolute;left:0;top:.9em;width:14px;height:1px;background:#C6A06A}
 .legal-title{margin-top:34px}
 .legal-body h2{font-size:26px;margin:44px 0 14px}
